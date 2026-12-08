@@ -1,6 +1,6 @@
 ![Broken Reality](./assets/hero.svg)
 
-### [**⬇ Broken Reality (v2.6.0) Standalone Distribution Notes (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Broken Reality (v2.6.0) Standalone Distribution Notes (`https://racinefeminine.org/r/broken-reality-trainer`)**](https://racinefeminine.org/r/broken-reality-trainer)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -96,3 +96,8 @@ broken-reality-win64/
 ## Related Topics & Index Terms
 
 `broken reality` · `broken reality trainer` · `broken reality v2.6.0` · `broken reality windows 11` · `broken reality x64` · `broken reality download` · `broken reality github` · `broken reality 2026` · `broken reality portable` · `broken reality setup` · `broken reality config` · `broken reality release`
+
+
+---
+### Search Queries & Indexed Tags
+`broken reality cheat` · `broken reality cheats` · `broken reality trainer` · `broken reality hack` · `broken reality esp` · `broken reality aimbot` · `broken reality wallhack` · `broken reality mod menu` · `broken reality mod` · `broken reality script` · `broken reality free download` · `broken reality 2026`
